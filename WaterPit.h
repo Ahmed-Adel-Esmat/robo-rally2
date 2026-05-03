@@ -8,7 +8,7 @@ public:
 
 	virtual void Apply(Grid* pGrid, GameState* pState, Player* pPlayer); // Applies the effect of the water pit
 
-
+	virtual int GetType() const;
 	virtual ~WaterPit();
 };
 

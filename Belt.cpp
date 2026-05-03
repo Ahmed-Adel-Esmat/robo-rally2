@@ -37,7 +37,13 @@ CellPosition Belt::GetEndPosition() const
 {
 	return endCellPos;
 }
-
+void Belt::Save(ofstream& OutFile)
+{
+	OutFile << position.GetCellNum() << " " << endCellPos.GetCellNum() << endl;
+}
+int Belt::GetType() const {
+	return 2; 
+}
 
 Belt::~Belt()
 {

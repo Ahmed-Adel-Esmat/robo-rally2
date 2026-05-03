@@ -1,4 +1,5 @@
 #include "Flag.h"
+#include "GameState.h"
 Flag::Flag(const CellPosition & flagposition) : GameObject(flagposition)
 {
 
@@ -19,8 +20,24 @@ void Flag::Apply(Grid* pGrid, GameState* pState, Player* pPlayer)
 
 	// 2- Apply the flag's effect by ending the game
 	//    Review the "pGrid" functions and decide which function can be used for that
-}
+    
+   
+        
+        Output* pOut = pGrid->GetOutput();
+        Input* pIn = pGrid->GetInput();
+        pOut->PrintMessage("You have reached a flag. Click to continue ...");
+        int x, y;
+        pIn->GetPointClicked(x, y);
+        pState->SetEndGame(true);
+    }
 
+void Flag::Save(ofstream& OutFile)
+{
+    OutFile << position.GetCellNum() << endl;
+}
+int Flag::GetType() const {
+    return 1; 
+}
 Flag::~Flag()
 {
 

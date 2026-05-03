@@ -77,6 +77,6 @@ public:
 	void UpdateInterface(const GameState* pState) const;
 
 	void PrintErrorMessage(string msg); // Shows msg on the status bar, waits for a click, then clears it
-
+	void SaveAll(ofstream& OutFile, int type);
 	~Grid();
 };

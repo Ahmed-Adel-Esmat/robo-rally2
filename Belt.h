@@ -11,7 +11,9 @@ public:
 
 	virtual void Apply(Grid* pGrid, GameState* pState, Player* pPlayer); // Applies the effect of the belt by moving player to belt's end cell
 
-	CellPosition GetEndPosition() const; // A getter for the endCellPos data member
+	CellPosition GetEndPosition() const;// A getter for the endCellPos data member
+	virtual void Save(ofstream& OutFile); 
+	virtual int GetType() const;
 	virtual ~Belt();
 };
 

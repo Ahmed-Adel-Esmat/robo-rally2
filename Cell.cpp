@@ -2,6 +2,7 @@
 
 #include "Grid.h"
 #include "GameObject.h"
+#include "flag.h"
 #include "Belt.h"
 #include "WaterPit.h"
 #include "Player.h"
@@ -53,7 +54,7 @@ Flag * Cell::HasFlag() const
 
 	///TODO: Implement the following function like HasBelt() function
 
-	return false; // THIS LINE SHOULD CHANGED WITH YOUR IMPLEMENTATION
+	return dynamic_cast<Flag*>(pGameObject); // THIS LINE SHOULD CHANGED WITH YOUR IMPLEMENTATION
 
 }
 WaterPit * Cell::HasWaterPit() const
@@ -61,7 +62,7 @@ WaterPit * Cell::HasWaterPit() const
 
 	///TODO: Implement the following function like HasBelt() function
 
-	return false; // THIS LINE SHOULD CHANGED WITH YOUR IMPLEMENTATION
+	return dynamic_cast<WaterPit*>(pGameObject);// THIS LINE SHOULD CHANGED WITH YOUR IMPLEMENTATION
 
 }
 
@@ -69,7 +70,7 @@ DangerZone * Cell::HasDangerZone() const
 {
 	///TODO: Implement the following function like HasBelt() function
 
-	return false; // THIS LINE SHOULD CHANGED WITH YOUR IMPLEMENTATION
+	return dynamic_cast<DangerZone*>(pGameObject); // THIS LINE SHOULD CHANGED WITH YOUR IMPLEMENTATION
 }
 
 

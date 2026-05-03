@@ -1,6 +1,9 @@
 #pragma once
 
 #include "Grid.h"
+#include <fstream>
+using namespace std;
+
 
 // Forward declarations
 class Player;
@@ -30,4 +33,7 @@ public:
 	// virtual void Load(ifstream& Infile)  = 0;
 
 	virtual ~GameObject();
+	virtual void save(ofstream& outfile) = 0;
+	virtual int GetType() const = 0; 
 };
+

@@ -26,6 +26,9 @@ bool RotatingGear::GetisClockWise() const
 {
 	return isClockWise;
 }
+int RotatingGear::GetType() const {
+	return 4; 
+}
 
 RotatingGear::~RotatingGear()
 {
